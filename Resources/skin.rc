@@ -1,0 +1,8 @@
+ELF_F BITMAP elf_f.bmp
+ELF_M BITMAP elf_m.bmp
+KNIGHT_F BITMAP knight_f.bmp
+KNIGHT_M BITMAP knight_m.bmp
+MAGIC_F BITMAP magic_f.bmp
+MAGIC_M BITMAP magic_m.bmp
+PRINCE BITMAP prince.bmp
+PRINCESS BITMAP princess.bmp

@@ -1,0 +1,8 @@
+*.dcu
+*.exe
+*.identcache
+*.local
+*.cfg
+*.dof
+*.ddp
+__history/
